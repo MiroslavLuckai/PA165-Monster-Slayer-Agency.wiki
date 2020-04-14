@@ -1,1 +1,1 @@
-![Use case diagram](PA165-Monster-Slayer-Agency/documentation/use-case-diagram.jpg)
+![Use case diagram](/documentation/use-case-diagram.jpg)
