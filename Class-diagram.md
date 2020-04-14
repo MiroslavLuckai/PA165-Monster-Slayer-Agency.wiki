@@ -1,1 +1,1 @@
-Class diagram:
+[[images/class_diagram.jpg]]
