@@ -1,1 +1,1 @@
-[[images/class-diagram.jpg]]
+[[images/class_diagram.jpg]]
