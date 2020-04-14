@@ -1,1 +1,1 @@
-![Use case diagram](documentation/use-case-diagram.jpg)
+[[images/use-case-diagram.jpg]]
